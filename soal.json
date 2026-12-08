@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Siapa penyusun nadlom عَقِيْدَةُ الْعَوَام?",
+    "option_A": "السَّيِّد مُحَمَّد الْمَرْزُوْقِيّ",
+    "option_B": "السَّيِّد عَلِيّ الْمَرْزُوْقِيّ",
+    "option_C": "السَّيِّد أَحْمَد الْمَرْزُوْقِي",
+    "option_D": "السَّيِّد حُسَيْن الْمَرْزُوْقِيّ",
+    "option_E": "السَّيِّد حُمَيْد الْمَرْزُوْقِيّ",
+    "answer_index": "2",
+    "explanation": "Syaikh Ahmad bin Muhammad bin Romadlon Manshur bin Muhammad Al Marzuqi Al Hasani Al Maliki Al Asy'ari adalah guru besar ahli qiro'ah dari Makkah. Nasab beliau bersambung kepada Sayyidina Hasan, cucu Nabi Muhammad ﷺ. Beliau lahir di Shanbat, Mesir, tahun 1205 H. Sejak muda telah menghafal Al-Qur’an, kemudian mendalami qira’ah asyrah dan berbagai disiplin ilmu lainnya. Pada tahun 1261 H diangkat menjadi mufti mazhab Maliki. Beliau mengajar Al-Qur’an, tafsir, dan berbagai ilmu di masjid. Pada akhir hayatnya beliau mengajarkan Tafsir Al-Baidlawi. Di antara murid beliau adalah Sayyid Ahmad Zaini Dahlan. Semoga Allah merahmati beliau."
+  },
+  {
+    "question": "Nadlom ‎الْخَرِيْدَةُ الْبَهِيَّة‎ adalah nadlom tentang ilmu?",
+    "option_A": "تَجْوِيْد",
+    "option_B": "توحيد",
+    "option_C": "أَدَب",
+    "option_D": "نَحْو",
+    "option_E": "فِقْه",
+    "answer_index": "1",
+    "explanation": "Al-Kharidah al-Bahiyyah adalah nadzam dengan bahr rajaz yang menerangkan ilmu tauhid, Nadzam ini mengandung 10 bagian, yaitu: Muqaddimah, Bayan al-Hukm al-‘Aqli, Bayan al-Wajib wa al-Mustahil wa al-Jaiz, Bayan Huduts al-‘Alam, Bayan as-Shifat al-‘Isyrin, Bayan al-Jaiz fi Haqqihi Ta‘ala, Bayan al-Wajib fi Haqq ar-Rusul, Bayan ma Yajibu I‘tiqaduh, Khatimah, Bayan Wujub at-Taubah"
+  },
+  {
+    "question": "Siapa penyusun nadlom ‎الْخَرِيْدَةُ الْبَهِيَّة‎?",
+    "option_A": "الشَّيْخ مُحَمَّد بْن أَحْمَد بْن أَحْمَد الْعَدَوِيّ الْمَالِكِي",
+    "option_B": "الشَّيْخ أَحْمَد بْن مُحَمَّد بْن أَحْمَد الْعَدَوِيّ الْمَالِكِيّ",
+    "option_C": "الشَّيْخ مُحَمَّد بْن مُحَمَّد بْن أَحْمَد الْعَدَوِيّ الْمَالِكِي",
+    "option_D": "الشَّيْخ أَحْمَد بْن أَحْمَد بْن مُحَمَّد الْعَدَوِيّ الْمَالِكِي",
+    "option_E": "الشَّيْخ مُحَمَّد بْن مُحَمَّد بْن مُحَمَّد الْعَدَوِيّ الْمَالِكِي",
+    "answer_index": "1",
+    "explanation": "Syaikh Ahmad bin Muhammad bin Ahmad al-‘Adawi al-Maliki, masyhur dengan nama Ad-Dardir, lahir di Bani ‘Adi pada tahun 1127 H, Beliau menghafal Al-Qur’an sejak kecil dan belajar kepada para ulama Al-Azhar, Di antara karya-karyanya:,Matn fiqh madzhab Maliki,Tuhfah al-Ikhwan,Dan karya-karya lainnya, Beliau wafat pada bulan Rabi‘ul Awwal tahun 1201 H رحمه الله تعالى."
+  },
+  {
+    "question": "Kitab الكيلاني adalah syarah dari kitab apa?",
+    "option_A": "مَتْن الْعِزِّيّ‎",
+    "option_B": "قَوَاعِدُ‏ الْإِعْرَاب‎",
+    "option_C": "نَظْمُ‏ التَّرْصِيْف‎",
+    "option_D": "مَتْنُ‏ الْبِنَاء وَالْأَسَاس‎",
+    "option_E": "لَامِيَّةُ‏ الْأَفْعَال‎",
+    "answer_index": "0",
+    "explanation": "Kitab شرح الكيلاني adalah kitab yang mensyarahi متن العِزِّيّ, yaitu kitab dasar dalam ilmu sharaf. Kitab syarah ini disusun oleh علي بن هشام الكيلاني, sedangkan متن العِزِّيّ disusun oleh عبد الوهاب بن إبراهيم الزنجاني  yang dikenal dengan nisbat العِزِّيّ. Kedua kitab tersebut termasuk rujukan penting dalam pembelajaran ilmu sharaf tingkat pemula. رحمهما الله تعالى. "
+  },
+  {
+    "question": "Siapa penyusun qosidah بُرْدَةُ الْمَدِيْح؟",
+    "option_A": "الشَّيْخ عَبْدُ‏ الرَّحْمن السُّيُوّطٍيّ‎",
+    "option_B": "الشَّيخ عَبّد الله الْفَاكِهِيّ‎",
+    "option_C": "الشَّيْخ إِبْرَاهِيْم التَّنُوْخِيّ‎",
+    "option_D": "الشَّيْخ مُحَمَّد الرَّمْلِيّ‎",
+    "option_E": " الشَّيْخ ‏مُحَمَّد بْن سَعِيْد الْبُوْصِيْرِيّ‎",
+    "answer_index": "4",
+    "explanation": "Qasidah Burdah (dikenal juga dengan Al-Kawakib ad-Durriyyah fi Madh Khayr al-Bariyyah) disusun oleh:, Muhammad ibn Sa'id al-Busiri (w. 695 H), Beliau adalah seorang penyair sufi asal Mesir yang dikenal luas karena qasidah pujiannya kepada Nabi Muhammad ﷺ."
+  }
+]
